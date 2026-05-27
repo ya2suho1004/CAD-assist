@@ -1,0 +1,464 @@
+{
+  "source_file": "기초제도_수행_1__모범답안.dxf",
+  "dxf_version": "AC1032",
+  "extents": {
+    "min": [
+      9.970983616977264,
+      9.961631555104077
+    ],
+    "max": [
+      287.0242565579019,
+      200.0202266242684
+    ]
+  },
+  "layers": [
+    {
+      "name": "0",
+      "color": 7,
+      "linetype": "CONTINUOUS"
+    },
+    {
+      "name": "C2",
+      "color": 1,
+      "linetype": "C4"
+    },
+    {
+      "name": "G",
+      "color": 3,
+      "linetype": "CONTINUOUS"
+    },
+    {
+      "name": "T",
+      "color": 2,
+      "linetype": "CONTINUOUS"
+    },
+    {
+      "name": "D",
+      "color": 7,
+      "linetype": "CONTINUOUS"
+    },
+    {
+      "name": "O",
+      "color": 3,
+      "linetype": "CONTINUOUS"
+    },
+    {
+      "name": "C3",
+      "color": 1,
+      "linetype": "CEN3"
+    },
+    {
+      "name": "P2",
+      "color": 1,
+      "linetype": "P2"
+    },
+    {
+      "name": "C",
+      "color": 1,
+      "linetype": "C"
+    },
+    {
+      "name": "H",
+      "color": 2,
+      "linetype": "H"
+    },
+    {
+      "name": "P1",
+      "color": 1,
+      "linetype": "P1"
+    },
+    {
+      "name": "DEFPOINTS",
+      "color": 7,
+      "linetype": "CONTINUOUS"
+    }
+  ],
+  "entity_summary": {
+    "LWPOLYLINE": 1,
+    "LINE": 17,
+    "TEXT": 6,
+    "ARC": 5,
+    "DIMENSION": 12
+  },
+  "entities": {
+    "LINE": [
+      {
+        "start": [
+          287.0,
+          190.0
+        ],
+        "end": [
+          10.0,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          59.39,
+          190.0
+        ],
+        "end": [
+          59.39,
+          200.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          158.15,
+          200.0
+        ],
+        "end": [
+          158.15,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          118.12,
+          200.0
+        ],
+        "end": [
+          118.12,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          249.49,
+          200.0
+        ],
+        "end": [
+          249.49,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          231.93,
+          200.0
+        ],
+        "end": [
+          231.93,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          185.57,
+          200.0
+        ],
+        "end": [
+          185.57,
+          190.0
+        ],
+        "layer": "G"
+      },
+      {
+        "start": [
+          56.05,
+          97.89
+        ],
+        "end": [
+          200.13,
+          97.89
+        ],
+        "layer": "C"
+      },
+      {
+        "start": [
+          89.79,
+          135.5
+        ],
+        "end": [
+          89.79,
+          94.89
+        ],
+        "layer": "C2"
+      },
+      {
+        "start": [
+          94.79,
+          135.59
+        ],
+        "end": [
+          94.79,
+          94.89
+        ],
+        "layer": "C2"
+      },
+      {
+        "start": [
+          68.62,
+          103.89
+        ],
+        "end": [
+          75.79,
+          103.89
+        ],
+        "layer": "O"
+      },
+      {
+        "start": [
+          75.79,
+          103.89
+        ],
+        "end": [
+          75.79,
+          97.89
+        ],
+        "layer": "O"
+      },
+      {
+        "start": [
+          224.79,
+          111.45
+        ],
+        "end": [
+          224.79,
+          84.12
+        ],
+        "layer": "C2"
+      },
+      {
+        "start": [
+          116.24,
+          95.34
+        ],
+        "end": [
+          223.79,
+          85.93
+        ],
+        "layer": "O"
+      },
+      {
+        "start": [
+          224.38,
+          109.89
+        ],
+        "end": [
+          135.98,
+          106.8
+        ],
+        "layer": "O"
+      },
+      {
+        "start": [
+          59.79,
+          97.89
+        ],
+        "end": [
+          75.79,
+          97.89
+        ],
+        "layer": "O"
+      },
+      {
+        "start": [
+          209.39,
+          97.89
+        ],
+        "end": [
+          238.59,
+          97.89
+        ],
+        "layer": "C"
+      }
+    ],
+    "CIRCLE": [],
+    "ARC": [
+      {
+        "center": [
+          89.79,
+          97.89
+        ],
+        "radius": 22.0,
+        "start_angle": 5.2,
+        "end_angle": 164.2,
+        "layer": "O"
+      },
+      {
+        "center": [
+          224.79,
+          97.89
+        ],
+        "radius": 12.0,
+        "start_angle": 264.8,
+        "end_angle": 92.0,
+        "layer": "O"
+      },
+      {
+        "center": [
+          135.63,
+          116.79
+        ],
+        "radius": 10.0,
+        "start_angle": 204.8,
+        "end_angle": 272.0,
+        "layer": "O"
+      },
+      {
+        "center": [
+          94.79,
+          97.89
+        ],
+        "radius": 35.0,
+        "start_angle": 24.8,
+        "end_angle": 180.0,
+        "layer": "O"
+      },
+      {
+        "center": [
+          116.68,
+          100.32
+        ],
+        "radius": 5.0,
+        "start_angle": 185.2,
+        "end_angle": 265.0,
+        "layer": "O"
+      }
+    ],
+    "LWPOLYLINE": [
+      {
+        "points": [
+          [
+            287.0,
+            10.0
+          ],
+          [
+            287.0,
+            200.0
+          ],
+          [
+            10.0,
+            200.0
+          ],
+          [
+            10.0,
+            10.0
+          ]
+        ],
+        "closed": true,
+        "layer": "O"
+      }
+    ],
+    "DIMENSION": [
+      {
+        "text": "130.0",
+        "measurement": 130.0,
+        "layer": "O"
+      },
+      {
+        "text": "5.0",
+        "measurement": 5.0,
+        "layer": "O"
+      },
+      {
+        "text": "14.0",
+        "measurement": 14.0,
+        "layer": "O"
+      },
+      {
+        "text": "15.999999999999993",
+        "measurement": 16.0,
+        "layer": "O"
+      },
+      {
+        "text": "6.000000000000057",
+        "measurement": 6.0,
+        "layer": "O"
+      },
+      {
+        "text": "9.999999999999709",
+        "measurement": 10.0,
+        "layer": "O"
+      },
+      {
+        "text": "4.999999999999858",
+        "measurement": 5.0,
+        "layer": "O"
+      },
+      {
+        "text": "12.000000000000366",
+        "measurement": 12.0,
+        "layer": "O"
+      },
+      {
+        "text": "34.99999999999981",
+        "measurement": 35.0,
+        "layer": "O"
+      },
+      {
+        "text": "22.00000000000095",
+        "measurement": 22.0,
+        "layer": "O"
+      },
+      {
+        "text": "355.0",
+        "measurement": 355.0,
+        "layer": "O"
+      },
+      {
+        "text": "172.99999999999994",
+        "measurement": 173.0,
+        "layer": "O"
+      }
+    ],
+    "TEXT": [
+      {
+        "text": "수행1",
+        "position": [
+          25.24,
+          192.73
+        ],
+        "layer": "G"
+      },
+      {
+        "text": "4/01",
+        "position": [
+          131.33,
+          192.73
+        ],
+        "layer": "G"
+      },
+      {
+        "text": "점수",
+        "position": [
+          234.49,
+          192.73
+        ],
+        "layer": "G"
+      },
+      {
+        "text": "학반/번호",
+        "position": [
+          75.32,
+          192.89
+        ],
+        "layer": "G"
+      },
+      {
+        "text": "성명",
+        "position": [
+          164.75,
+          192.73
+        ],
+        "layer": "G"
+      },
+      {
+        "text": "홍길동",
+        "position": [
+          197.66,
+          192.73
+        ],
+        "layer": "G"
+      }
+    ],
+    "MTEXT": []
+  }
+}
